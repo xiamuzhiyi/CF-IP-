@@ -48,7 +48,7 @@
 149.28.94.161:8443#🇺🇸 | Los Angeles | ⬇️21.7MB/s | v4 | ❤️CF
 142.252.101.38:443#🇺🇸 | Los Angeles | ⬇️21.5MB/s | v4 | ❤️CF
 203.88.125.254:443#🇺🇸 | Los Angeles | ⬇️21.0MB/s | v4 | ❤️CF
-38.55.111.251:443#🇺🇸 | Los Angeles | ⬇️20.8MB/s | v4 | ❤️CF
+43.159.4.80:443#🇸🇬 | Singapore | ⬇️86.8MB/s | v4 | ❤️CF
 154.9.249.40:443#🇺🇸 | Los Angeles | ⬇️20.8MB/s | v4 | ❤️CF
 23.142.200.214:443#🇺🇸 | Salt Lake City | ⬇️20.6MB/s | v4 | ❤️CF
 144.225.6.90:443#🇺🇸 | Los Angeles | ⬇️20.6MB/s | v4 | ❤️CF
